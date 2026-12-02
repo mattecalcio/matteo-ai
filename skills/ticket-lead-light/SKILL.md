@@ -20,8 +20,9 @@ agent or you; its `review` setting does not apply to a light run.
 **Stay in the turn.** Drover reads an idle lead as a finished cycle. Keep the
 turn active through the tag, including while the builder works.
 
-1. **Start.** Resolve the `ticket-lead` skill from the skill catalog and follow
-   its `references/start.md`. The implementation skill is `implement-light`.
+1. **Start.** Resolve the `ticket-lead` skill from the skill catalog. In its
+   `references` directory, read `start.md`. The implementation skill is
+   `implement-light`.
    Add to the builder's message: "Choose proportional verification, and run
    every check the repository requires for this change."
 
@@ -55,6 +56,7 @@ turn active through the tag, including while the builder works.
 
 ## After the PR opens
 
-When drover sends review feedback, a merge conflict, or failing CI, read
-`references/pr-feedback.md` in the `ticket-lead` skill and follow it. The PR's
-review is this ticket's first review, not a second opinion on one already done.
+When drover sends review feedback, a merge conflict, or failing CI, resolve
+`ticket-lead` from the skill catalog. In its `references` directory, read
+`pr-feedback.md` and follow it. The PR's review is this ticket's first review,
+not a second opinion on one already done.

@@ -86,8 +86,8 @@ Do not start tests, reviews, or implementation work to fill the template.
    **Write in the plainest words that are still exact.**
 
    - Use short sentences and everyday words. Write "not tested", not
-     "unverified boundary". Write "needs sudo once on each machine", not
-     "a root step".
+     "unverified boundary". Write "run setup once on each machine", not
+     "a setup step".
    - Say what happens and to whom: "Uploading a file that isn't a GPX shows
      an error and saves nothing."
    - The first time you use a term the reviewer may not know, explain it in
